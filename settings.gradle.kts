@@ -24,3 +24,9 @@ dependencyResolutionManagement {
 
 rootProject.name = "Tradernet"
 include(":app")
+include(":core:design")
+include(":core:network")
+include(":feature:quotes:presentation")
+include(":feature:quotes:domain")
+include(":feature:quotes:data")
+include(":feature:quotes:remote")

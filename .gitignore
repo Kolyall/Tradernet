@@ -8,8 +8,12 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
-/build
+build/
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+/.idea/
+
+# Kotzilla MCP — содержит API-ключ, скачивается вручную с console.kotzilla.io
+app/kotzilla.json
