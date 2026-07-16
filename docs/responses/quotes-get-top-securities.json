@@ -1,0 +1,148 @@
+{
+  "tickers": [
+    "GEMA",
+    "NVTK",
+    "SNGS",
+    "LKOH",
+    "TRNFP",
+    "TATN",
+    "MAGN",
+    "GAZP",
+    "GMKN",
+    "ALRS",
+    "CHMF",
+    "X5",
+    "SIBN",
+    "LQDT",
+    "ROSN",
+    "FESH",
+    "RAGR",
+    "OZON",
+    "SNGSP",
+    "PHOR",
+    "VTBR",
+    "MTSS",
+    "YDEX",
+    "SBERP",
+    "SVCB",
+    "MOEX",
+    "MSNG",
+    "VKCO",
+    "SPBE",
+    "RUAL"
+  ],
+  "details": {
+    "GEMA": {
+      "name": "ПАО ММЦБ ао"
+    },
+    "NVTK": {
+      "name": "ПАО НОВАТЭК ао"
+    },
+    "SNGS": {
+      "name": "Сургутнефтегаз ПАО акции об."
+    },
+    "LKOH": {
+      "name": "НК ЛУКОЙЛ (ПАО) - ао"
+    },
+    "TRNFP": {
+      "name": "Транснефть ПАО акц.пр."
+    },
+    "TATN": {
+      "name": "ПАО Татнефть ао"
+    },
+    "MAGN": {
+      "name": "Магнитогорск.мет.комб ПАО ао"
+    },
+    "GAZP": {
+      "name": "Газпром (ПАО) ао"
+    },
+    "GMKN": {
+      "name": "ГМК Нор.Никель ПАО ао"
+    },
+    "ALRS": {
+      "name": "АЛРОСА ПАО ао"
+    },
+    "CHMF": {
+      "name": "Северсталь (ПАО)ао"
+    },
+    "X5": {
+      "name": "Корпоративный центр ИКС 5"
+    },
+    "SIBN": {
+      "name": "Газпром нефть ПАО ао"
+    },
+    "LQDT": {
+      "name": "БПИФ Ликвидность УК ВИМ"
+    },
+    "ROSN": {
+      "name": "ПАО НК Роснефть"
+    },
+    "FESH": {
+      "name": "ДВ морское пароходство ПАО ао"
+    },
+    "RAGR": {
+      "name": "Группа Русагро"
+    },
+    "OZON": {
+      "name": "МКПАО Озон"
+    },
+    "SNGSP": {
+      "name": "Сургутнефтегаз ПАО ап"
+    },
+    "PHOR": {
+      "name": "ФосАгро ПАО ао"
+    },
+    "VTBR": {
+      "name": "ао ПАО Банк ВТБ"
+    },
+    "MTSS": {
+      "name": "Мобильные ТелеСистемы ПАО ао"
+    },
+    "YDEX": {
+      "name": "МКПАО ЯНДЕКС"
+    },
+    "SBERP": {
+      "name": "Сбербанк России ПАО ап"
+    },
+    "SVCB": {
+      "name": "Совкомбанк ао"
+    },
+    "MOEX": {
+      "name": "ПАО Московская Биржа"
+    },
+    "MSNG": {
+      "name": "МосЭнерго акции обыкн."
+    },
+    "VKCO": {
+      "name": "Международная компания ПАО ВК"
+    },
+    "SPBE": {
+      "name": "СПБ Биржа ао"
+    },
+    "RUAL": {
+      "name": "РУСАЛ ОК МКПАО ао"
+    }
+  },
+  "buttons": {
+    "blocks": [
+      {
+        "title": "Sources of information",
+        "type": "sheet",
+        "color": null,
+        "icon": "info",
+        "group": 1,
+        "items": [
+          {
+            "id": "source_0",
+            "type": "plain",
+            "color": null,
+            "action": "none",
+            "title": "Sources of information",
+            "url": null,
+            "text": "Source of statistical, analytical and financial data: PRAAMS https://praa.ms/ and Financial Modeling Prep https://financialmodelingprep.com/developer/docs/. The presented data are displayed in real time. Freedom Finance is not responsible for the accuracy correctness, completeness and timeliness of the data. Data is updated once a day."
+          }
+        ]
+      }
+    ]
+  }
+}
