@@ -3,6 +3,8 @@
 Android-приложение с экраном котировок, обновляющихся в реальном времени по WebSocket
 (`wss://wss.tradernet.com/`).
 
+<img src="docs/screenshots/quotes_screen.png" alt="Экран котировок" width="320" />
+
 ## Стек
 
 - Kotlin, Jetpack Compose, Material 3
